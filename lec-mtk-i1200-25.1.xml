@@ -10,7 +10,7 @@
 
 	<default revision="scarthgap" />
 
-	<project name="meta-adlink-mtk.git" path="src/meta-adlink-mtk" remote="adlink" revision="1974dad06716d786171a4e49e3bc80e1297d2a3d" upstream="rity-scarthgap-v25.1">
+	<project name="meta-adlink-mtk.git" path="src/meta-adlink-mtk" remote="adlink" revision="9d0f21fca2e74fbac9f674c3020884fbbecee25c" upstream="rity-scarthgap-v25.1">
 		<copyfile dest="setup_adlink_env.sh" src="setup_adlink_env.sh" />
 	</project>
 
